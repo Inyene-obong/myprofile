@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section{
+    height: 100vh;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    line-height: 1.6;
+    background-color: rgb(209, 212, 212);
+    color: #333;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 50px;
+}
+.logo{
+    margin-right: 10px;
+}
+
+.logo img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.nav {
+    background-color: #e4eded;
+    padding: 10px;
+    gap: 10px;
+    border: 1px solid;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(74, 73, 73);
+}
+
+.image img{
+    height: 200px;
+    width: 200px;
+    border: solid 10px;
+    color: white;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 10px;
+    
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.bold{
+    background-color: black;
+    color: blanchedalmond;
+    border-radius: 20px;
+    width: 20px;
+}
+.hero{
+    width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    background-color:  rgb(199, 199, 198);
+    margin: 20px;
+    padding: 10px;
+    gap: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.image{
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+
+}
+
+.work{
+    background-color: burlywood;
+    color: blanchedalmond;
+    padding: 10px;
+    border-radius: 20px;
+    height: 50px;
+
+}
+.more{
+    gap: 10px;
+}
+.about{
+    width: 100%;
+    height: 500px;
+    background-color:  rgb(199, 199, 198);
+    padding: 20px;
+}
+
+.skills{
+    background-color:  rgb(199, 199, 198);
+    height: 500px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.projects{
+    background-color:  rgb(199, 199, 198);
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+
+}
+.projects h3{
+    grid-column: 1 / 4;
+}
+
+.one{
+overflow: hidden;
+
+}
+
+.one img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.two{
+    overflow: hidden;
+}
+
+.two img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.lake{
+    background-color: #333;
+    color: blanchedalmond;
+    padding: 10px;
+    border-radius: 20px;
+    display: inline;
+
+}
+.river{
+    background-color: #333;
+    color: blanchedalmond;
+    padding: 10px;
+    border-radius: 20px;
+    display: inline;
+
+}
+.ocean{
+    background-color: #333;
+    color: blanchedalmond;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+
+.contact{
+    background-color:  rgb(199, 199, 198);
+    box-sizing: content-box;
+    padding: 20px;
+    width: 100%;
+    border: 5px;
+    height: 200px;
+    border-radius: 20px;
+}
+ 
+.hireme{
+    background-color:  rgb(199, 199, 198);
+    height: 500px;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+footer{
+    background-color: rgb(179, 172, 172);
+    color: rgb(66, 64, 62);
+    height: 50px;
+    border-radius: 5px;
+}
+
+.extreme{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 10px;
+}
+
+    
+.blue-dot {
+    display: inline-block;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(79, 28, 231);
+    border-radius: 50%;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
